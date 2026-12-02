@@ -1,0 +1,45 @@
+{
+  "title": "Substack Newsletter & Posts Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "publications": {
+      "title": "Substack Publication URLs",
+      "type": "array",
+      "description": "One or more Substack publication URLs (supports both *.substack.com and custom domains like https://www.lennysnewsletter.com or https://www.oneusefulthing.org).",
+      "editor": "stringList",
+      "default": ["https://www.oneusefulthing.org"],
+      "prefill": ["https://www.oneusefulthing.org"]
+    },
+    "sort": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sort posts by newest or top.",
+      "editor": "select",
+      "enum": ["new", "top"],
+      "enumTitles": ["Newest First", "Top Posts"],
+      "default": "new"
+    },
+    "maxPostsPerPublication": {
+      "title": "Max Posts per Publication",
+      "type": "integer",
+      "description": "Maximum number of posts to extract from each publication.",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 2000
+    },
+    "includeFullContent": {
+      "title": "Fetch Full Article Content & Markdown",
+      "type": "boolean",
+      "description": "Fetch full public article body HTML and convert to clean AI/RAG-ready Markdown.",
+      "default": true
+    },
+    "keywordFilter": {
+      "title": "Optional Keyword Filter",
+      "type": "string",
+      "description": "Only include posts whose title or subtitle contains this keyword (case-insensitive). Leave empty to extract all posts.",
+      "editor": "textfield",
+      "default": ""
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Substack Posts Overview",
+      "transformation": {
+        "fields": [
+          "publication",
+          "title",
+          "author",
+          "audience",
+          "likes",
+          "commentCount",
+          "postDate",
+          "canonicalUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "publication": { "label": "Publication", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "author": { "label": "Author", "format": "text" },
+          "audience": { "label": "Access", "format": "text" },
+          "likes": { "label": "Likes", "format": "number" },
+          "commentCount": { "label": "Comments", "format": "number" },
+          "postDate": { "label": "Published", "format": "date" },
+          "canonicalUrl": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

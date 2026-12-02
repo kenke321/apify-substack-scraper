@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "substack-newsletter-scraper",
+  "title": "Substack Newsletter & Posts Scraper",
+  "description": "Fast, lightweight Substack Scraper. Extract newsletter posts, full article text, clean AI/RAG-ready Markdown, likes, comments, and podcast audio URLs from any Substack publication (including custom domains) — no login required.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}
